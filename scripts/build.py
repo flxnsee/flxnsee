@@ -34,6 +34,8 @@ ROLES = [
 # (repo, blurb, icon). Public repos only: the README links each card to its repo.
 # The locked slot always comes last; keep the count odd so the grid stays even.
 PROJECTS = [
+    ("gamedev-toolkit", "Game-dev toolkit for AI coding agents: Godot, Unity, Unreal, Roblox and Blender skills plus checks on your real project.", "gamepad"),
+    ("islet", "A lightweight Dynamic Island for Windows: live media, timers, battery and volume in a spring-animated pill.", "island"),
     ("faceit-analyzer", "Turns a Faceit CS2 match history into K/D trends, per-map stats and the weak spots the official site hides.", "crosshair"),
     ("parcel-tracker-bot", "Telegram bot that keeps an eye on AliExpress parcels and pings you when they move.", "parcel"),
     ("flansee", "HABITAT OS: my portfolio as a living ASCII habitat you can wander through.", "sprout"),
@@ -42,6 +44,8 @@ PROJECTS = [
 # Pinned rarity for projects that matter more than their stars and commit dates say.
 # Values: legendary, epic, rare, common. Everything else is scored automatically.
 RARITY_OVERRIDE = {
+    "gamedev-toolkit": "legendary",
+    "islet": "legendary",
     "faceit-analyzer": "legendary",
 }
 
@@ -75,7 +79,7 @@ SANS = "'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif"
 MONO = "'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace"
 LANG_COLORS = {
     "Python": "#3572A5", "C#": "#178600", "Go": "#00ADD8", "TypeScript": "#3178c6",
-    "JavaScript": "#f1e05a", "HTML": "#e34c26", "CSS": "#663399", "C++": "#f34b7d",
+    "JavaScript": "#f1e05a", "Rust": "#dea584", "HTML": "#e34c26", "CSS": "#663399", "C++": "#f34b7d",
 }
 
 
@@ -223,12 +227,15 @@ ICONS = {
     "parcel": ["..aaaaa..", ".abbcbba.", "abbbcbbba", "aaaacaaaa", "abbbcbbba", "abbbcbbba", "abbbbbbba", "abbbbbbba", "aaaaaaaaa"],
     "chat": [".aaaaaaa.", "abbbbbbba", "abbbbbbba", "abcbcbcba", "abbbbbbba", ".aaaaaaa.", "..aa.....", ".aa......", "........."],
     "sprout": [".......aa", ".....aaa.", "..bb.aa..", ".bbbba...", "..bbca...", "....c....", "....c....", "..ddddd..", "...ddd..."],
+    "gamepad": [".........", ".........", ".aaaaaaa.", "aabaaacaa", "abbbacaca", "aabaaacaa", "aaaaaaaaa", "aa.....aa", "........."],
+    "island": [".........", ".........", ".aaaaaaa.", "aaaaaacaa", "abbaaccca", "abbaaccca", ".aaaaaaa.", ".........", "........."],
     "locked": ["...aaa...", "..a...a..", "..a...a..", ".bbbbbbb.", ".bbbcbbb.", ".bbbcbbb.", ".bbbbbbb.", ".bbbbbbb.", "........."],
 }
 ICON_COLORS = {
     "cat": ("peach", "text", "rose"), "crosshair": ("rose", "muted", "butter"),
     "parcel": ("butter", "peach", "text"), "chat": ("sky", "card", "text"),
     "sprout": ("mint", "mint", "muted", "peach"), "locked": ("muted", "border", "text"),
+    "gamepad": ("lav", "card", "rose"), "island": ("text", "peach", "mint"),
 }
 
 

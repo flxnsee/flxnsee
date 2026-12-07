@@ -35,8 +35,8 @@ ROLES = [
 # The locked slot always comes last; keep the count odd so the grid stays even.
 PROJECTS = [
     ("gamedev-toolkit", "Game-dev toolkit for AI coding agents: Godot, Unity, Unreal, Roblox and Blender skills plus checks on your real project.", "gamepad"),
-    ("islet", "A lightweight Dynamic Island for Windows: live media, timers, battery and volume in a spring-animated pill.", "island"),
-    ("faceit-analyzer", "Turns a Faceit CS2 match history into K/D trends, per-map stats and the weak spots the official site hides.", "crosshair"),
+    ("islet", "A Dynamic Island for Windows 10/11 that replaces the taskbar: live media, timers, battery and volume. Rust + Tauri 2.", "island"),
+    ("faceit-analyzer", "Go web app that turns a Faceit CS2 match history into K/D trends, per-map stats and the weak spots.", "crosshair"),
     ("parcel-tracker-bot", "Telegram bot that keeps an eye on AliExpress parcels and pings you when they move.", "parcel"),
     ("flansee", "HABITAT OS: my portfolio as a living ASCII habitat you can wander through.", "sprout"),
 ]

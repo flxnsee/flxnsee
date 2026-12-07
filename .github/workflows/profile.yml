@@ -27,8 +27,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      # The regular cards keep rebuilding next to the winter ones,
+      # so switching the README back after the holidays shows fresh data right away.
       - name: Draw cards
-        run: python scripts/build.py --out dist
+        run: |
+          python scripts/build.py --out dist
+          python scripts/snow.py --out dist
         env:
           # Optional PROFILE_TOKEN (classic PAT, read:user) also counts private contributions.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
